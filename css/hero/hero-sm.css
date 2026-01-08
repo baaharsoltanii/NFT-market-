@@ -1,0 +1,106 @@
+.hero{
+    background-color: var( --bg-main);
+    width: 100%;
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 30px;
+    gap: 40px;
+}
+
+.hero_title{
+    font-weight: 700;
+    font-size: 4.5rem;
+    line-height: 110%;
+    letter-spacing: 0%;
+    margin-bottom: 1.6rem;
+    padding-bottom: 10px;
+}
+
+.hero_discribtion{
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 140%;
+    letter-spacing: 0%;
+    /* margin-bottom: 3.2rem; */
+    
+}
+
+.hero_pic{
+    width: 100%;
+    
+    /* display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center; */
+}
+
+.hero_pic_img{
+    width: 100%;
+    
+}
+.hero_pic_img_item{
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+}
+
+.hero_pic_info{
+    background-color: var(--bg-secondary);
+    padding: 22px ;
+    border-radius: 0 0 20px 20px;
+}
+
+.hero_pic_title{
+    font-weight: 600;
+    font-size: 1.8rem;
+    line-height: 140%;
+    letter-spacing: 0%;
+    margin-bottom: 8px;
+}
+
+.hero_pic_logo{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+
+}
+
+.hero_btn {
+    width: 100%;
+    margin-top: 40px;
+}
+
+.hero_avrages{
+    margin-top: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.avrage_num{
+    font-weight: 700;
+    font-size: 2.2rem;
+    line-height: 120%;
+    letter-spacing: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avrage_title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    font-size: 1.4rem;
+    line-height: 140%;
+    letter-spacing: 0%;
+}
+
+.avrage{
+    width: 100%;
+}

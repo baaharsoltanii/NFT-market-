@@ -1,0 +1,3 @@
+@import url(/css/trendcollection/trend-lg.css);
+@import url(/css/trendcollection/trend-md.css) screen and (max-width:991px);
+@import url(/css/trendcollection/trend-sm.css) screen and (max-width:576px);
